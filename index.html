@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Blend & Supercar - Luxury Coffee Café with Supercar Culture. Premium Moscow-inspired espresso blends, exclusive photo games, and elite experiences in Bangalore.">
+    <meta name="keywords" content="luxury coffee, supercar culture, specialty espresso, Moscow café, Bangalore premium coffee">
+    <meta name="author" content="Blend & Supercar Studio">
+    <meta property="og:title" content="Blend & Supercar - Luxury Coffee & Supercar Culture">
+    <meta property="og:description" content="Experience premium caffeine culture merged with supercar aesthetics">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1559056199-590e1ce7d89d?w=1200&q=80">
+    <meta property="og:type" content="website">
+    
+    <title>Blend & Supercar - Premium Coffee & Supercar Culture | Bangalore</title>
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/pages.css">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%23D4AF37'>🏎️</text></svg>">
+    
+    <!-- Preload critical assets -->
+    <link rel="preload" as="font" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" crossorigin>
+</head>
+<body>
+    <!-- Main Application Container -->
+    <div id="app"></div>
+
+    <!-- Floating Music Player (Static) -->
+    <div id="musicPlayer" class="music-player">
+        <div class="player-compact">
+            <div class="track-info">
+                <div class="track-title">♫ Lofi Coffee Vibes</div>
+            </div>
+            <button id="playToggle" class="play-btn">▶</button>
+        </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div id="toastContainer" class="toast-container"></div>
+
+    <!-- Preload Images for Better Performance -->
+    <link rel="prefetch" href="https://images.unsplash.com/photo-1559056199-590e1ce7d89d?w=800&q=80">
+    <link rel="prefetch" href="https://images.unsplash.com/photo-1447933601403-0c6688e566e0?w=800&q=80">
+
+    <!-- JavaScript Modules -->
+    <script src="js/data.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/chatbot.js"></script>
+    <script src="js/music.js"></script>
+    <script src="js/photogame.js"></script>
+    <script src="js/router.js"></script>
+    <script src="js/pages.js"></script>
+    <script src="js/app.js"></script>
+
+    <!-- YouTube API for Music Player -->
+    <script async src="https://www.youtube.com/iframe_api"></script>
+
+    <!-- Analytics & Performance Monitoring (Optional - Currently Disabled) -->
+    <script>
+        // Page load performance tracking
+        window.addEventListener('load', () => {
+            if (window.performance && window.performance.timing) {
+                const perfData = window.performance.timing;
+                const pageLoadTime = perfData.loadEventEnd - perfData.navigationStart;
+                console.log('Page Load Time:', pageLoadTime + 'ms');
+            }
+        });
+    </script>
+</body>
+</html>
